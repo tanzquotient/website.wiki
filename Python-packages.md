@@ -6,3 +6,4 @@ Keep in mind that if the person who implemented a feature is not available anymo
 | Package name | version (date of last update) | Purpose of the package | Dependencies | Need exactly version x (reason?) |
 |--------------|-------------------------------|------------------------|--------------|-----------------------------------------:|
 | django-ical | 1.4 (21.06.2017) | iCal calendar syncronisation | - | - |
+| pylint | 1.7.2 (24.08.2017) | Rate quality of code and check [PEP8](https://www.python.org/dev/peps/pep-0008/) compliance | isort>=4.2.5, six, mccabe, astroid>=1.5.1 | - |
