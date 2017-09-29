@@ -3,6 +3,7 @@ https://docs.djangoproject.com/en/1.10/topics/i18n/translation/#trans-template-t
 
 Run `django-admin makemessages -a` to create the .po files. 
 > Works only with _gettext_ installed
+
 then after you've updated the German text in the .po file you can run
 `django-admin compilemessages `
 to compile the language files.
