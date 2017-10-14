@@ -20,3 +20,4 @@ docker-compose build
 scripts/makemigrations.sh
 scripts/migrate.sh
 ```
+- Don't forget to update [the table of our dependencies](https://github.com/tanzquotient/tq_website/wiki/Python-packages)!
