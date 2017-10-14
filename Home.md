@@ -4,4 +4,4 @@ To get an overview of the used Python packages, take a look at [this page](https
 
 [Translation of the TQ Website](https://github.com/tanzquotient/tq_website/wiki/Translation-of-the-TQ-website)
 
-[Solving an error message when trying to migrate](solving_migrate_error)
+[Solving an error message when trying to migrate](https://github.com/tanzquotient/tq_website/wiki/Solving-migration-errors)
