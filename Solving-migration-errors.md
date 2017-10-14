@@ -1,3 +1,5 @@
+The steps described in this article were developed for [this commit](https://github.com/tanzquotient/tq_website/commit/238c0fbb66560df996e5186fef9a141d769c726c). It took a long time to arrive at this solution. So now that you're here: it's not because you're stupid!
+
 # Scenario:
 You try to migrate using our ```scripts/makemigrations.sh``` and ```scripts/migrate.sh``` scripts.<br>
 When you run ```makemigrations.sh```, everything is fine and you get a list of (external) apps for which updates exist:
@@ -6,7 +8,7 @@ But when you run ```migrate.sh```, you get the following error message:
 ![error output of migrate.sh](https://github.com/tanzquotient/tq_website/blob/master/docs/img/example_migrate.png)
 # Solution:
 - Locate the Python packages corresponding to the Django apps that are listed by ```makemigrations.sh```.
-- Find the entries (and therefore the versions) of the packages in our ```configurations/python-requirements```.
+- Find the entries (and therefore the versions) of the packages in our ```configurations/python-requirements```. In the images above, the affected packages are ```cmsplugin-filer```, ```django-filer``` (not sure if both are needed... if in doubt, just upgrade all candidates) ```djangocms-googlemap```, ```djangocms-inherit``` and ```djangocms-link```.
 - Search for the packages on [PyPI](https://pypi.python.org/pypi) and get the newest version.
 - Update ```python-requirements.txt``` to the new values.<br>
 **Always use == to indicate versions, never use >= !**<br>
