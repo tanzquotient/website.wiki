@@ -7,4 +7,4 @@ To get an overview of the used Python packages, take a look at [this page](https
 [Solving an error message when trying to migrate](https://github.com/tanzquotient/tq_website/wiki/Solving-migration-errors)
 
 ## Tips when working on the production server:
-**Never ever use ```docker-compose down```!!!** This will delete the database!
+- **Never ever use ```docker-compose down```!!!** This will delete the database!
