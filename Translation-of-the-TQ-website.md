@@ -16,3 +16,8 @@ Check in the language files as well, we don't compile a second time on the live 
 # Mac install gettext
 1. `brew install gettext` in Terminal and then 
 1. `brew link gettext --force` to make it work ;)
+
+# Generate new binary files (.mo) after changing ASCII file (.po) 
+  ```shell
+docker-compose run --rm django python3 manage.py compilemessages
+  ```
