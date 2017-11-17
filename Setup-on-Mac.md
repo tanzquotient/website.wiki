@@ -2,7 +2,7 @@ Welcome!
 
 If you have a Mac and prefer to use GUIs, the following tutorial gives an alternative way over the command line setup:
 
-1. Download the necessary Software:
+# Download the necessary Software:
 
 * [Docker for Mac](https://store.docker.com/editions/community/docker-ce-desktop-mac)
 
@@ -10,7 +10,7 @@ If you have a Mac and prefer to use GUIs, the following tutorial gives an altern
 
 * [Sequel Pro](https://sequelpro.com/download#auto-start)
 
-Debugger
+# Debugger
 
 1.   Open the pycharm settings
 2.   In the *Settings / Preferences* dialog go to *Build, Execution, Deployment* and then *Docker*
