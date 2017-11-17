@@ -29,3 +29,5 @@ If you have a Mac and prefer to use GUIs, the following tutorial gives an altern
 8.   In the pop-up, with the tq_website configuration selected, choose *Host* to be *0.0.0.0*
 
 # Sequel Pro
+![Login](https://github.com/tanzquotient/tq_website/blob/master/docs/img/SequelProLogin.jpg)
+Password: root
