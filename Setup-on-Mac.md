@@ -27,3 +27,5 @@ If you have a Mac and prefer to use GUIs, the following tutorial gives an altern
 
 7.   Apply and close, go back to the main editor. In the right upper corner click on the combo box reading *tq_website*, and then *Edit Configurations*
 8.   In the pop-up, with the tq_website configuration selected, choose *Host* to be *0.0.0.0*
+
+# Sequel Pro
