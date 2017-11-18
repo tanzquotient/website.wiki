@@ -31,3 +31,9 @@ If you have a Mac and prefer to use GUIs, the following tutorial gives an altern
 # Sequel Pro
 ![Login](https://github.com/tanzquotient/tq_website/blob/master/docs/img/SequelProLogin.jpg)
 Password: root
+
+# PyCharm
+1. On the main menu, choose File | Open.
+2. Select the directory that contains the desired source code (pulled from git repository).
+3. Click ok.
+
