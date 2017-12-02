@@ -15,6 +15,12 @@ The following Celery tasks are responsible for the payment system:
 - The downloaded files are saved in ```BASE_DIR/FDS_DATA_PATH```, where ```BASE_DIR``` and ```FDS_DATA_PATH``` are stored inside ```tq_website/settings.py```. (```BASE_DIR``` is the project root directory, ```FDS_DATA_PATH = fds_data```)
 - Processed files are marked by appending ```.processed``` to the filename.
 
+## What does it mean if a payment is marked as ```MANUAL```?
+A payment can be marked for manual processing if in one of the following cases:
+- The payment cannot be related ("matched") to a course subscription.
+- The paid amount is not enough to pay the subscription.
+- The paid amount is higher than the subscription cost.
+
 ## High level procedure
 First, the payments are fetched and saved. Involved files: 
 - The payments to our bank account are fetched from an SFTP server from PostFinance.
