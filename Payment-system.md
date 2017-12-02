@@ -11,16 +11,18 @@ The following Celery tasks are responsible for the payment system:
 
 ## How and where are the transactions stored?
 - The information about the transactions are stored on an SFTP server maintained by PostFinance.
-- The data format is called [ISO 20022](https://www.six-interbank-clearing.com/dam/downloads/en/standardization/iso/swiss-recommendations/implementation-guidelines-camt.pdf). It is XML based.
+- The data format is called [ISO 20022](https://www.six-interbank-clearing.com/dam/downloads/en/standardization/iso/swiss-recommendations/implementation-guidelines-camt.pdf). It is XML based. The pages 37-43 describe the XML attributes: Use this e. g. to see what information is stored and how it can be accessed.
 - The downloaded files are saved in ```BASE_DIR/FDS_DATA_PATH```, where ```BASE_DIR``` and ```FDS_DATA_PATH``` are stored inside ```tq_website/settings.py```. (```BASE_DIR``` is the project root directory, ```FDS_DATA_PATH = fds_data```)
 - Processed files are marked by appending ```.processed``` to the filename.
 
 ## High level procedure
 First, the payments are fetched and saved. Involved files: 
 - The payments to our bank account are fetched from an SFTP server from PostFinance.
-- The XML files are parsed and for each transaction, a Payment object is inserted into the database. Afterwards, the XML file is marked as processed.
-- Debit transactions (money that goes out of our account) are marked as ```IRRELEVANT```, 
+- The XML files are parsed and for each transaction, a Payment object is inserted into the database. (The Payments have state ```NEW``` at this point.) Afterwards, the XML file is marked as processed.
+- The following operations are applied to new payments: Debit transactions (money that goes out of our account) are marked as ```IRRELEVANT```. Process the credit transactions (money comes into our account) in the following way: If something goes wrong while processing a payment, set the payment state to ```MANUAL```. If the payment can be successfully matched to a course subscription, a SubscriptionPayment is created and stored in the database. Then, the payment status is changed: If the payed amount is equal to the amount that is to be paid, the state of the Payment object is set to ```MATCHED```. If the payed amount is not enough or too much, the state of the Payment object is set to ```MANUAL```.
+Finally, all ```MATCHED``` payments are marked as paid and ```PROCESSED```.
 
 ## Which files are involved?
 - ```tq_website/tasks.py```: contains the Celery tasks
 - ```payments/postfinance_connector.py```: Contains code to download XML files from a PostFinance SFTP server and extract payments from them
+- ```payments/payment_processor.py```: Contains code to process the new payments.
