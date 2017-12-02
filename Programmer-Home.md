@@ -12,5 +12,7 @@ Welcome to the tq_website wiki!
 
 [Docker: Failed building wheel for cffi](docker-failed-building-wheel)
 
+[[How the payment system works|Payment system]]
+
 ## Tips when working on the production server:
 - **Never ever use ```docker-compose down```!!!** This will delete the database!
