@@ -11,7 +11,7 @@ The following Celery tasks are responsible for the payment system:
 # How and where are the transactions stored?
 - The information about the transactions are stored on an SFTP server maintained by PostFinance.
 - The data format is called [ISO 20022](https://www.six-interbank-clearing.com/dam/downloads/en/standardization/iso/swiss-recommendations/implementation-guidelines-camt.pdf). It is XML based. The pages 37-43 describe the XML attributes: Use this e. g. to see what information is stored and how it can be accessed.
-- The downloaded files are saved in ```BASE_DIR/FDS_DATA_PATH```, where ```BASE_DIR``` and ```FDS_DATA_PATH``` are stored inside ```tq_website/settings.py```. (```BASE_DIR``` is the project root directory, ```FDS_DATA_PATH = fds_data```)
+- The downloaded files are saved in ```BASE_DIR/FDS_DATA_PATH```, where ```BASE_DIR``` and ```FDS_DATA_PATH``` are stored inside ```tq_website/settings.py```. (```BASE_DIR``` is the project root directory, ```FDS_DATA_PATH = 'fds_data'```)
 - Processed files are marked by appending ```.processed``` to the filename.
 # What does "process payments" mean?
 When a payment is said to be "processed", it means that the system tries to relate ("match") a payment to a course subscription. If the subscription cannot be successfully matched and/or the paid amount is not correct, human intervention is needed. This is indicated by setting the payment status to ```MANUAL```.
@@ -33,3 +33,4 @@ Finally, all ```MATCHED``` payments are marked as paid and ```PROCESSED```.
 - ```tq_website/tasks.py```: contains the Celery tasks
 - ```payments/postfinance_connector.py```: Contains code to download XML files from a PostFinance SFTP server and extract payments from them
 - ```payments/payment_processor.py```: Contains code to process the new payments.
+- ```payments/models.py```: Contains the classes related to payments (especially ```Payment``` and ```SubscriptionPayment```)
