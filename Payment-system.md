@@ -28,6 +28,7 @@ First, the payments are fetched and saved. Involved files:
 - The XML files are parsed and for each transaction, a Payment object is inserted into the database. (The Payments have state ```NEW``` at this point.) Afterwards, the XML file is marked as processed.
 - The following operations are applied to new payments: Debit transactions (money that goes out of our account) are marked as ```IRRELEVANT```. Process the credit transactions (money comes into our account) in the following way: If something goes wrong while processing a payment, set the payment state to ```MANUAL```. If the payment can be successfully matched to a course subscription, a SubscriptionPayment is created and stored in the database. Then, the payment status is changed: If the payed amount is equal to the amount that is to be paid, the state of the Payment object is set to ```MATCHED```. If the payed amount is not enough or too much, the state of the Payment object is set to ```MANUAL```.
 Finally, all ```MATCHED``` payments are marked as paid and ```PROCESSED```.
+- In all cases where a subscription is marked as paid, an "online payment successful" email is sent to the user.
 
 # Which files are involved?
 - ```tq_website/tasks.py```: contains the Celery tasks
