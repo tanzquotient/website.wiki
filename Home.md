@@ -3,7 +3,7 @@
 ## User area
 Here you find:
 - Guides for all resorts of the TQ board
-- How do I...
+- [[How do I...| Howtos]]
 
 ## [[Programmer area|Programmer Home]]
 Here you find:
