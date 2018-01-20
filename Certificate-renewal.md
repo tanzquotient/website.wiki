@@ -7,7 +7,7 @@ The live server uses https://letsencrypt.org to provide secure, HTTPS connection
 
  * Renew certificates:
 
-       certbot renewal
+       certbot renew
 
  * Start the live server again:
 
