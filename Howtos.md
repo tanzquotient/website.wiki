@@ -1,5 +1,7 @@
 # Howtos
-This page provides information of what can be done in the TQ Website.
+This page provides information of what can be done in the TQ Website. Available Howtos so far:
+- [Export (payment) information of the teachers](https://github.com/tanzquotient/tq_website/wiki/Howtos/_edit#export-payment-information-of-the-teachers)
+- [Add a new partner association](https://github.com/tanzquotient/tq_website/wiki/Howtos/_edit#add-a-new-partner-association)
 
 ## Export (payment) information of the teachers
 The following steps refer to the buttons in the admin panel. If you cannot see them, you probably don't have enough rights. Please contact the administrator in this case.
