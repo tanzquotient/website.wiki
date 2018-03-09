@@ -13,6 +13,13 @@ Currently, there are no tests.
 ## Test environment
 Some testing data is stored in so called fixtures. The most important data is:
 ### Root user:
-name: root
+name: root<br />
+password: root<br />
+### Test users:
+- name: Max Mustermann<br />
+  password: testtest<br />
+  email: example@host.com<br />
 
-password: root
+- name: Maxima Musterfrau<br />
+  password: testtest<br />
+  email: example_2@host.com<br />
