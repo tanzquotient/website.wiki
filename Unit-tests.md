@@ -9,3 +9,10 @@ The tests can be run by invoking ```scripts/run_tests.sh``` from the project roo
 
 ## Parts of the code for which tests exist
 Currently, there are no tests.
+
+## Test environment
+Some testing data is stored in so called fixtures. The most important data is:
+### Root user:
+name: root
+
+password: root
