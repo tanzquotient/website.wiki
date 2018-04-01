@@ -2,6 +2,8 @@ Welcome to the tq_website wiki!
 
 [Setup on Mac](https://github.com/tanzquotient/tq_website/wiki/Setup-on-Mac)
 
+[Common problems](https://github.com/tanzquotient/tq_website/wiki/Common-problems)
+
 [Overview of the used Python packages](https://github.com/gitsimon/tq_website/wiki/Python-packages).
 
 [Translation of the TQ Website](https://github.com/tanzquotient/tq_website/wiki/Translation-of-the-TQ-website)
