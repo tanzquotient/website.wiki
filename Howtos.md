@@ -3,6 +3,22 @@ This page provides information of what can be done in the TQ Website. Available 
 - [Export (payment) information of the teachers](https://github.com/tanzquotient/tq_website/wiki/Howtos/_edit#export-payment-information-of-the-teachers)
 - [Add a new partner association](https://github.com/tanzquotient/tq_website/wiki/Howtos/_edit#add-a-new-partner-association)
 
+## Enrol in a course
+- If you do not have an account on the website: Create one.
+- If you already have an account, but forgot your password, click on "Forgot Password?" in the login form and follow the instructions.
+- Log in.
+- Go to courses.
+  ![enrolment instruction picture 1](https://github.com/tanzquotient/tq_website/blob/master/docs/img/tq_website_howto_enrol1.png)
+- Scroll down and click on the "Anmelden" link of the course you want to enrol in. In the example picture, this is the "Collaboration Cubaliente".
+  ![enrolment instruction picture 2](https://github.com/tanzquotient/tq_website/blob/master/docs/img/tq_website_howto_enrol2.png)
+- You are now at the enrolment page. It should look something like this:
+  ![enrolment instruction picture 3](https://github.com/tanzquotient/tq_website/blob/master/docs/img/tq_website_howto_enrol3.png)
+- If you are enrolling to a couple course, you can enrol together with your partner. For this, enter his/her email address in the field "Partner email". Note that this must be the email address that your partner uses in his TQ account. You can also enrol alone, and we will try to find a partner for you.
+- Not required: Give us some hints about your experience and/or other comments.
+- Check the checkbox.
+- Click on the "Anmelden" button.
+- Congratulations, you have successfully enrolled! Check your email account for a confirmation email, click the link in it and wait for a second email from us where we confirm your enrolment definitely.
+
 ## Export (payment) information of the teachers
 The following steps refer to the buttons in the admin panel. If you cannot see them, you probably don't have enough rights. Please contact the administrator in this case.
 - Go to Courses --> Course offerings.
