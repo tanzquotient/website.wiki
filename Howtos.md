@@ -1,6 +1,7 @@
 # Howtos
 This page provides information of what can be done in the TQ Website. Available Howtos so far:
 - [Enrol in a course](https://github.com/tanzquotient/tq_website/wiki/Howtos#enrol-in-a-course)
+- [I have problems enrolling](https://github.com/tanzquotient/tq_website/wiki/Howtos#i-have-problems-enrolling)
 - [Export (payment) information of the teachers](https://github.com/tanzquotient/tq_website/wiki/Howtos/#export-payment-information-of-the-teachers)
 - [Add a new partner association](https://github.com/tanzquotient/tq_website/wiki/Howtos/#add-a-new-partner-association)
 
