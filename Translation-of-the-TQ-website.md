@@ -12,6 +12,8 @@ to compile the language files.
 
 Check in the language files as well, we don't compile a second time on the live server
 
+Please use English as the default language and then add German translations.
+
 
 # Mac install gettext
 1. `brew install gettext` in Terminal and then 
