@@ -1,6 +1,14 @@
+# Related documentation
 Use the `trans` tag in HTML sites for django:
 https://docs.djangoproject.com/en/1.10/topics/i18n/translation/#trans-template-tag
 
+# What to do
+Essentially, you have to run two scripts:
+
+```scripts/makemessages.sh```<br />
+```scripts/compilemessages.sh```
+
+# Manual way (deprecated for our project)
 Run `django-admin makemessages -a` to create the .po files. 
 > Works only with _gettext_ installed, see below for installation
 
