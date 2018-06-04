@@ -3,9 +3,9 @@ This page contains information about all the Python packages that are used somew
 
 Keep in mind that if the person who implemented a feature is not available anymore, this page is the only reliable source of information about the dependencies.
 
-| Package name | version (date of last update) | Purpose of the package | Dependencies | Need exactly version x (reason?) |
+| Package name | version (date of last check for updates) | Purpose of the package | Dependencies | Need exactly version x (reason?) |
 |--------------|-------------------------------|------------------------|--------------|-----------------------------------------:|
 | django-ical | 1.4 (26.08.2017) | iCal calendar syncronisation | Django>=1.3.4, icalendar>=3.1, pytz | - |
 | pylint | 1.7.2 (26.08.2017) | Rate quality of code and check [PEP8](https://www.python.org/dev/peps/pep-0008/) compliance | isort>=4.2.5, six, mccabe, astroid>=1.5.1 | - |
 | graphviz | 0.8 (26.08.2017) | Write UML diagrams in good graphics formats, e. g. png | - | - |
-| sphinx | 1.7.5 (03.06.2018) | Documentation | ? | -
+| python.dotenv | 0.8.2 (04.06.2018) | Needed for ReadTheDocs.org | ? | -
